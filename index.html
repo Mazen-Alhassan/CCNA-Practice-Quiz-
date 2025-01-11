@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="main">
+        <header class="header">
+            <a href="#" class="logo">Kyuri.</a>
+            <nav class="navbar">
+                <a href="#" class="active">Home</a>
+                <a href="#" id="contact-link">Contacts</a>
+            </nav>
+        </header>
+
+        <div class="container">
+            <section class="quiz-section">
+                <div class="quiz-box">
+                    <h1>CCNA Practice Test</h1>
+                    <div class="quiz-header">
+                        <span>Quiz Website Tutorial</span>
+                        <span class="header-score">Score 0 / 20</span>
+                    </div>
+                    <h2 class="question-text">1. Which protocol is used to find the MAC address of a device given its IP address?</h2>
+                    <div class="option-list"></div>
+                    <div class="quiz-footer">
+                        <span class="question-total">1 of 20 Questions</span>
+                        <button class="next-btn">Next</button>
+                    </div>
+                </div>
+                <div class="result-box">
+                    <h2>Your Score!</h2>
+                    <div class="percentage-container">
+                        <div class="circular-progress">
+                            <span class="progress-value">0%</span>
+                        </div>
+                        <span class="score-text">Your score 0 out of 20</span>
+                    </div>
+                    <div class="buttons">
+                        <button class="tryAgain-btn">Try Again</button>
+                        <button class="goHome-btn">Go to Home</button>
+                    </div>
+                </div>
+            </section>
+            <section class="home">
+                <div class="home-content">
+                    <h1>CCNA Practice</h1>
+                    <p>Prepare for your CCNA certification with our comprehensive practice quizzes. Test your knowledge on networking fundamentals, IP connectivity, security fundamentals, and more. Our quizzes are designed to help you succeed and achieve your certification goals. Stay tuned, more quizzes are on the way :)</p>
+                    <button class="start-btn" id="start-quiz-btn">Start Quiz</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div class="popup-info" id="quiz-guide-popup">
+        <h2>Quiz Guide</h2>
+        <span class="info">1. Read each question carefully before selecting an answer.</span>
+        <span class="info">2. You can only select one answer per question.</span>
+        <span class="info">3. After answering a question, click the "Next" button to proceed to the next question.</span>
+        <span class="info">4. You cannot change your answer once you proceed to the next question.</span>
+        <span class="info">5. Your score will be displayed at the end of the quiz along with a percentage of correct answers.</span>
+        <div class="btn-group">
+            <button class="info-btn exit-btn">Exit Quiz</button>
+            <a href="#" class="info-btn continue-btn">Continue</a>
+        </div>
+    </div>
+
+    <div class="popup-info" id="contact-popup">
+        <h2>Contact Information</h2>
+        <span class="info">Email: mazen.alhassann@gmail.com</span>
+        <span class="info">LinkedIn: <a href="https://www.linkedin.com/in/mazen-alhassan3489" target="_blank">www.linkedin.com/in/mazen-alhassan3489</a></span>
+        <div class="btn-group">
+            <button class="info-btn" id="close-contact-popup">Close</button>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
